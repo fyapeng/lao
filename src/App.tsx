@@ -293,23 +293,8 @@ function HomeView() {
         </div>
       </section>
 
-      <section className="max-w-[1200px] mx-auto px-6 py-16 space-y-12">
+      <section className="max-w-[1200px] mx-auto px-6 py-16">
         <MagazineSection />
-
-        <div className="rounded-2xl bg-[#EFEAE0] border border-black/10 p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-          <div className="space-y-1">
-            <div className="font-mono-tab text-[12px] text-[#6D4D2B] uppercase tracking-wider">Blog &amp; Archive</div>
-            <p className="text-[14.5px] text-[#5E574D]">过往微信公众号长文与随笔已统一归档至主站「博客 · 札记」频道。</p>
-          </div>
-          <a
-            href="https://sencium.org/notes"
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex items-center gap-1.5 px-5 py-2.5 rounded-full bg-[#6D4D2B] text-[#FAF9F5] text-[13px] font-medium hover:opacity-90 shrink-0"
-          >
-            前往博客归档 <ArrowUpRight className="w-4 h-4" />
-          </a>
-        </div>
       </section>
     </>
   );

@@ -142,7 +142,7 @@ function Pages() {
     const baseTitle = HALL_TITLES[issue.key] ?? `申椿 · ${issue.char}`;
     if (pathname === '/topics') {
       const topic = topics.find(t => t.key === issue.key && t.path === 'topics');
-      document.title = topic ? `${topic.title} · ${baseTitle}` : baseTitle;
+      document.title = topic ? `${topic.title} · 申椿 · ${issue.char}` : baseTitle;
     } else {
       document.title = baseTitle;
     }
